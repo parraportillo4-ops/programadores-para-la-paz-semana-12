@@ -1,0 +1,18 @@
+Describe en pasos simples cómo funcionaría el sistema Petición en 3
+Clics.
+
+1. El ciudadano crea una causa con título, descripción y destinatario.
+
+2. El sistema registra la causa y la activa para recibir apoyos.
+
+3. Otros ciudadanos apoyan con un clic, verificando su identidad
+brevemente.
+
+4. El sistema cuenta los apoyos en tiempo real y muestra el avance.
+
+5. Al cumplir la meta o el plazo, genera un PDF con la petición y los
+firmantes.
+
+6. El sistema envía el documento al destinatario y notifica a los
+firmantes.
+

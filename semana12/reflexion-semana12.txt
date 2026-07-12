@@ -1,0 +1,18 @@
+¿Qué aprendiste durante el curso sobre el uso de la tecnología para
+fortalecer la participación ciudadana y la organización comunitaria?
+
+Este curso me dejó claro, primero que nada, que la tecnología no es
+neutral: las plataformas digitales moldean cómo vemos la realidad y
+ejercemos ciudadanía, aprendí que herramientas como Git y GitHub no son
+solo para programadores, también ayudan a equipos comunitarios a
+organizar su trabajo con backlog e iteraciones claras. A su vez, entendí
+que una base de datos bien diseñada y el uso de JSON permiten un
+seguimiento confiable de las causas, y que la estabilidad de los
+servidores genera confianza: si la plataforma falla, la gente se
+desmoviliza. Valoro la importancia de avisos accesibles para informar
+sin abrumar, que los roles definidos en una comunidad potencian el
+impacto; pero sobre todo, aprendí que la automatización debe ser
+responsable para nunca exponer datos personales.
+
+La ciudadanía digital no es solo firmar, es participar con conciencia y
+cuidado colectivo.

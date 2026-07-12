@@ -1,0 +1,14 @@
+Describe una automatización simple usando n8n o Telegram.
+
+Evento que activa: cuando una causa alcanza el 50% o el 100% de los
+apoyos necesarios.
+
+Mensaje que se envía: "¡La causa [nombre de la causa] ya cuenta con
+[número] apoyos! se acerca a su meta. Haz clic para ver el progreso y
+compartir: [enlace público]
+
+Información que NO debe enviarse: nombres completos, correos
+electrónicos, números de teléfono, cédulas, direcciones,
+comentarios personales ni ningún dato que identifique individualmente a
+los firmantes.
+

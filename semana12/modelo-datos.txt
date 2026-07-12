@@ -1,0 +1,37 @@
+Describe un modelo básico de datos con al menos dos entidades.
+
+1. Causa
+
+id (clave primaria)
+titulo
+descripcion
+destinatario (autoridad o entidad a quien va dirigida)
+fecha_creacion
+fecha_limite (plazo para recolectar apoyos)
+estado (abierta, cerrada, enviada)
+
+Guarda la información de cada petición, quién la recibe, plazos y su
+estado actual para dar seguimiento.
+
+2. Usuario
+
+id (clave primaria)
+nombre
+email (para verificar identidad y notificar)
+telefono (opcional)
+fecha_registro
+
+Identifica a las personas que participan, permitiendo contacto y
+evitando apoyos duplicados.
+
+3. Apoyo
+
+id (clave primaria)
+causa_id (clave foránea que relaciona con Causa)
+usuario_id (clave foránea que relaciona con Usuario)
+fecha_apoyo
+comentario (opcional)
+
+Registra qué usuario apoya qué causa y cuándo, siendo entonces el
+vínculo que contabiliza el respaldo ciudadano y genera la evidencia de
+participación.
